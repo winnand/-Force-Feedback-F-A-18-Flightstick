@@ -1,12 +1,11 @@
 # F-A-18-Flightstick
 F/A-18 inspired flightstick with F/A-18 inspired throttle and BF109 rudder pedals. Fully custom throttle and rudder mechanisms, custom gimbal holder.
-I made this since I love playing flight simulators like Digital Combat Simulator and recently bought the F/A-18 module. I wanted a (somewhat) faithful recreation of the stick and other controls. I originally wanted to make it full force feedback, but I figured out that would be an expensive endeavor and almost impossible to design by one person, so I changed it to a non FFB simpit (hence the name of the repo).
 
-Multiple angles of the full 3D model
-Wiring diagram (if applicable)
-BOM in table format at the end of the README
+I made this since I love playing flight simulators like Digital Combat Simulator and recently bought the F/A-18 module. I wanted a (somewhat) faithful recreation of the stick and other controls. I originally wanted to make it full force feedback, but I figured out that would be an expensive endeavor and almost impossible to design by one person, so I changed it to a non FFB simpit.
 
-# Credit: 
+To use the project, build it and connect it to a computer with a flight simulator. Use the FreeJoy configurator to configure the controller and bind the inputs to the flight simulator. Fire up the simulator and test it out. 
+
+# Credits: 
 - pshakya980 on Printables for the Flight Stick model	Link: https://www.printables.com/model/1268406-fa-18-flight-stick
 - TheSimNet on Thingiverse for the trigger module		Link: http://www.thingiverse.com/thing:6289942
 - SteveS42 on Printables for the C-clamp model			Link: https://www.printables.com/model/1171072-c-clamp-fusion-customizable
@@ -14,9 +13,23 @@ BOM in table format at the end of the README
 - Tacticaltactics on Thingiverse for the Throttle Grip	Link: https://www.thingiverse.com/thing:4770133
 - Taumelscheibe on Thingiverse for the BF109 pedals		Link: https://www.thingiverse.com/thing:3245604
 
-#Images:
+# Images:
 
-#BOM
+<img width="1920" height="1080" alt="Rudder_pedals_2026-Mar-26_12-24-22AM-000_CustomizedView34569200277" src="https://github.com/user-attachments/assets/2d5a2d4e-06c6-480d-a8f1-78bba605b6c6" />
+<img width="1920" height="1080" alt="Rudder_pedals_2026-Mar-26_12-24-39AM-000_CustomizedView15121264675" src="https://github.com/user-attachments/assets/76a0becc-62cc-4e67-876f-eba3c5f120aa" />
+<img width="1920" height="1080" alt="Full_Model_2026-Mar-26_12-23-22AM-000_CustomizedView5187900494" src="https://github.com/user-attachments/assets/26c6f175-aa8f-4193-88e0-61e2a37ce714" />
+<img width="1520" height="1140" alt="Grip_2026-Feb-09_10-00-18PM-000_CustomizedView14577876269_png" src="https://github.com/user-attachments/assets/52ed8b47-3399-41af-99a8-bd788f9d1aec" />
+<img width="1520" height="1140" alt="Grip_2026-Feb-09_09-58-58PM-000_CustomizedView7734213135_png" src="https://github.com/user-attachments/assets/f1eb2050-1aeb-403a-bbce-e71bad3a8ac2" />
+<img width="1920" height="722" alt="gimbal_frame_assembly_2026-Jan-20_10-18-54PM-000_CustomizedView5253953984_png" src="https://github.com/user-attachments/assets/243a201e-cede-46f3-b84a-4737334de7f8" />
+<img width="1920" height="1080" alt="gimbal_frame_assembly_2026-Mar-26_12-25-55AM-000_CustomizedView32283967258" src="https://github.com/user-attachments/assets/651c6407-425a-4814-a81f-d78e1c347717" />
+
+# Wiring Diagram
+
+<img width="835" height="742" alt="image" src="https://github.com/user-attachments/assets/c182b48e-6442-41f4-ad37-26218bef9e21" />
+<img width="493" height="558" alt="image" src="https://github.com/user-attachments/assets/38d3b40c-a321-4e81-94d8-3f3aaf8de5a1" />
+<img width="1306" height="584" alt="image" src="https://github.com/user-attachments/assets/eed8a65a-3791-41cb-83e5-a50accbc759e" />
+
+# BOM
 | Name on Seller Website                                                                                                           | Description              | Min. Quantity | Seller Link                                          | Color/Size                                            | Quantity | Unit Price (\$) | Total Price (\$) | Running Total (\$) | Note                             |
 |----------------------------------------------------------------------------------------------------------------------------------|--------------------------|---------------|------------------------------------------------------|-------------------------------------------------------|----------|-----------------|------------------|--------------------|----------------------------------|
 | HZWDONE STM32F103C6T6 STM32F103C8T6 ARM STM32 Minimum System Development Board Module For Arduino                                | Microcontroller          | 1             | https://www.aliexpress.us/item/3256809531654480.html | Color: STM32F103C8T6 Type-C                           | 1        | \$4.37          | \$4.37           | \$4.37             |                                  |
