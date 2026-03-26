@@ -24,6 +24,11 @@ BOM in table format at the end of the README
 <img width="1920" height="722" alt="gimbal_frame_assembly_2026-Jan-20_10-18-54PM-000_CustomizedView5253953984_png" src="https://github.com/user-attachments/assets/243a201e-cede-46f3-b84a-4737334de7f8" />
 <img width="1920" height="1080" alt="gimbal_frame_assembly_2026-Mar-26_12-25-55AM-000_CustomizedView32283967258" src="https://github.com/user-attachments/assets/651c6407-425a-4814-a81f-d78e1c347717" />
 
+# Wiring Diagram
+
+<img width="835" height="742" alt="image" src="https://github.com/user-attachments/assets/c182b48e-6442-41f4-ad37-26218bef9e21" />
+<img width="493" height="558" alt="image" src="https://github.com/user-attachments/assets/38d3b40c-a321-4e81-94d8-3f3aaf8de5a1" />
+<img width="1306" height="584" alt="image" src="https://github.com/user-attachments/assets/eed8a65a-3791-41cb-83e5-a50accbc759e" />
 
 # BOM
 | Name on Seller Website                                                                                                           | Description              | Min. Quantity | Seller Link                                          | Color/Size                                            | Quantity | Unit Price (\$) | Total Price (\$) | Running Total (\$) | Note                             |
